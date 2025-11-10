@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .kop-surat {
+            text-align: center;
+            border-bottom: 3px double #000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .kop-surat h1 {
+            margin: 5px 0;
+            font-size: 14pt;
+        }
+        .kop-surat h2 {
+            margin: 3px 0;
+            font-size: 12pt;
+            font-weight: bold;
+        }
+        .kop-surat p {
+            margin: 2px 0;
+            font-size: 10pt;
+        }
+        .judul-proposal {
+            text-align: center;
+            font-size: 14pt;
+            font-weight: bold;
+            margin: 20px 0;
+            text-decoration: underline;
+        }
+        .section {
+            margin-bottom: 15px;
+        }
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 9pt;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 6px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        .ttd-section {
+            margin-top: 30px;
+        }
+        .ttd-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+        }
+        .ttd-box {
+            text-align: center;
+            width: 45%;
+        }
+        .ttd-space {
+            height: 60px;
+        }
+        .page-break {
+            page-break-after: always;
+        }
+        
+        /* --- STYLE TAMBAHAN --- */
+        #btn-download {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        #btn-download:hover {
+            background-color: #0056b3;
+        }
+
+        @media print {
+            body {
+                margin: 0;
+                padding: 15px;
+            }
+            /* Sembunyikan tombol saat di-print */
+            #btn-download {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <button id="btn-download">Download Proposal (PDF)</button>
+
+    <div id="proposal-content">
+        
+        <div class="kop-surat">
+            <h1>PEMERINTAH DESA KLIKIRAN</h1>
+            <h2>BADAN USAHA MILIK DESA</h2>
+            <h2>BUMDESA CIPTA KARYA KLIKIRAN</h2>
+            <p>Alamat: Jl. Desa Klikiran RT02/RW01, Desa Klikiran, Kecamatan Jatibarang</p>
+            <p>Kabupaten Brebes, Jawa Tengah 52261</p>
+        </div>
+
+        <div class="judul-proposal">PROPOSAL PENGAJUAN DANA</div>
+        <div class="judul-proposal">USAHA BUDIDAYA TANAMAN PADI BERKELANJUTAN</div>
+
+        <div class="section">
+            <div class="section-title">I. PENDAHULUAN</div>
+            <p><strong>1.1 Latar Belakang</strong><br>
+            BUMDesa Cipta Karya Klikiran sebagai ujung tombak penggerak perekonomian desa memiliki peran strategis dalam meningkatkan kesejahteraan masyarakat. Salah satu potensi unggulan desa yang dapat dikelola secara profesional adalah di sektor pertanian, khususnya budidaya padi. Melihat peluang dan potensi lahan yang tersedia, BUMDesa mengusulkan kegiatan budidaya tanaman padi intensif selama tiga musim tanam untuk meningkatkan produktivitas, ketahanan pangan, dan pendapatan asli desa.</p>
+
+            <p><strong>1.2 Tujuan Proposal</strong><br>
+            Proposal ini diajukan untuk memperoleh pendanaan senilai <strong>Rp 156.000.000,-</strong> (Seratus Lima Puluh Enam Juta Rupiah) guna membiayai kegiatan usaha budidaya padi selama tiga musim tanam dengan sistem penjualan borong pada saat panen.</p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">II. VISI DAN MISI USAHA BUMDESA</div>
+            <p><strong>2.1 Visi</strong><br>
+            "Menjadi pelopor ketahanan pangan dan penggerak ekonomi desa yang mandiri, berdaya saing, dan berkelanjutan melalui pengelolaan sektor pertanian yang profesional dan modern."</p>
+
+            <p><strong>2.2 Misi</strong><br>
+            1. Mengoptimalkan Potensi Lokal: Memanfaatkan lahan dan sumber daya manusia desa secara maksimal untuk menciptakan nilai ekonomi.<br>
+            2. Meningkatkan Kesejahteraan Bersama: Menciptakan lapangan kerja dan meningkatkan pendapatan bagi masyarakat desa.<br>
+            3. Menerapkan Pertanian Berkelanjutan: Mengelola usaha dengan prinsip ramah lingkungan dan efisiensi sumber daya.<br>
+            4. Membangun Kemandirian Ekonomi: Mengurangi ketergantungan pada pihak luar dan memperkuat siklus ekonomi dalam desa.</p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">III. RINCIAN KEGIATAN DAN ANGGARAN</div>
+            <p><strong>3.1 Rencana Kegiatan</strong><br>
+            - Komoditas: Padi Varietas Unggul<br>
+            - Lokasi: Lahan sawah di Desa Klikiran<br>
+            - Periode Usaha: 3 Musim Tanam (1 tahun)<br>
+            - Luas Lahan: 2 Bau per Musim<br>
+            - Sistem Penjualan: Borong di lahan saat siap panen</p>
+
+            <p><strong>3.2 Rencana Anggaran Biaya (RAB)</strong><br>
+            <em>Berbasis Harga Pasar Wilayah Brebes</em></p>
+
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Komponen Pengeluaran</th>
+                    <th>Volume</th>
+                    <th>Satuan</th>
+                    <th>Harga Satuan (Rp)</th>
+                    <th>Jumlah (Rp)</th>
+                </tr>
+                <tr>
+                    <td colspan="6" style="font-weight: bold; text-align: center;">A. BIAYA TETAP</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Sewa Lahan 3 Musim</td>
+                    <td>6</td>
+                    <td>Bau</td>
+                    <td>12.000.000</td>
+                    <td>72.000.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: right; font-weight: bold;">Subtotal Biaya Tetap</td>
+                    <td style="font-weight: bold;">72.000.000</td>
+                </tr>
+                <tr>
+                    <td colspan="6" style="font-weight: bold; text-align: center;">B. BIAYA VARIABLE</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Bibit Unggul</td>
+                    <td>180</td>
+                    <td>Kg</td>
+                    <td>15.000</td>
+                    <td>2.700.000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pengolahan Lahan (Traktor)</td>
+                    <td>6</td>
+                    <td>Bau</td>
+                    <td>1.600.000</td>
+                    <td>9.600.000</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Pupuk Kimia</td>
+                    <td>6</td>
+                    <td>Paket</td>
+                    <td>5.500.000</td>
+                    <td>33.000.000</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Pestisida & Herbisida</td>
+                    <td>6</td>
+                    <td>Paket</td>
+                    <td>2.500.000</td>
+                    <td>15.000.000</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Tenaga Kerja Tanam & Perawatan</td>
+                    <td>210</td>
+                    <td>HOK</td>
+                    <td>75.000</td>
+                    <td>15.750.000</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Operasional & Transportasi</td>
+                    <td>3</td>
+                    <td>Paket</td>
+                    <td>2.275.000</td>
+                    <td>6.825.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: right; font-weight: bold;">Subtotal Biaya Variabel</td>
+                    <td style="font-weight: bold;">80.875.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: right; font-weight: bold;">TOTAL BIAYA</td>
+                    <td style="font-weight: bold;">152.875.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: right; font-weight: bold;">DANA YANG DIAJUKAN</td>
+                    <td style="font-weight: bold;">156.000.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: right; font-weight: bold;">CADANGAN RISIKO</td>
+                    <td style="font-weight: bold;">3.125.000</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <div class="section-title">IV. PROYEKSI PENDAPATAN DAN KEUNTUNGAN</div>
+            <p><strong>4.1 Asumsi Perhitungan:</strong><br>
+            - Total biaya produksi 3 musim: Rp 152.875.000,-<br>
+            - Dana yang diajukan: Rp 156.000.000,-<br>
+            - Target ROI: 10% per tahun<br>
+            - Alokasi PAD: 10% dari keuntungan bersih</p>
+
+            <p><strong>4.2 Proyeksi Keuangan 3 Musim:</strong></p>
+            <table>
+                <tr>
+                    <th>Uraian</th>
+                    <th>Nilai (Rp)</th>
+                </tr>
+                <tr>
+                    <td>Total Biaya Produksi</td>
+                    <td>152.875.000</td>
+                </tr>
+                <tr>
+                    <td>Target Pendapatan Kotor</td>
+                    <td>168.562.500</td>
+                </tr>
+                <tr>
+                    <td>Keuntungan Sebelum PAD</td>
+                    <td>15.687.500</td>
+                </tr>
+                <tr>
+                    <td>Alokasi PAD (10%)</td>
+                    <td>1.568.750</td>
+                </tr>
+                <tr>
+                    <td style="font-weight: bold;">KEUNTUNGAN BERSIH BUMDESA</td>
+                    <td style="font-weight: bold;">14.118.750</td>
+                </tr>
+                <tr>
+                    <td style="font-weight: bold;">ROI</td>
+                    <td style="font-weight: bold;">10,04%</td>
+                </tr>
+            </table>
+
+            <p><strong>4.3 Rincian per Musim:</strong><br>
+            - Biaya per musim: Rp 50.958.333,-<br>
+            - Pendapatan per musim: Rp 56.187.500,-<br>
+            - Keuntungan per musim: Rp 5.229.167,-<br>
+            - Kontribusi PAD per musim: Rp 522.917,-</p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">V. MEKANISME PELAKSANAAN</div>
+            <p>1. <strong>Tahap Persiapan:</strong> Penyiapan lahan, pengadaan bibit dan pupuk<br>
+            2. <strong>Tahap Pelaksanaan:</strong> Penanaman, pemupukan, penyemprotan, dan perawatan<br>
+            3. <strong>Tahap Panen & Pasca Panen:</strong> Panen dan penjualan sistem borong<br>
+            4. <strong>Tahap Pelaporan:</strong> Pertanggungjawaban keuangan dan evaluasi</p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">VI. PENUTUP</div>
+            <p>Demikian proposal ini kami ajukan dengan perhitungan yang matang. Usaha ini diharapkan dapat meningkatkan PAD sebesar Rp 1.568.750 dan memberikan keuntungan bagi BUMDesa sebesar Rp 14.118.750. Besar harapan kami proposal ini mendapat persetujuan.</p>
+        </div>
+
+        <div class="ttd-section">
+            <div class="ttd-container">
+                <div class="ttd-box">
+                    <p>Ketua BUMDesa</p>
+                    <div class="ttd-space"></div>
+                    <p>[Nama Terang]</p>
+                </div>
+                <div class="ttd-box">
+                    <p>Sekretaris BUMDesa</p>
+                    <div class="ttd-space"></div>
+                    <p>[Nama Terang]</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px;">
+                <p>Mengetahui,<br>
+                Kepala Desa Klikiran</p>
+                <div class="ttd-space"></div>
+                <p>[Nama Terang]</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; font-size: 9pt; border-top: 1px solid #000; padding-top: 10px;">
+            <p><strong>Catatan:</strong><br>
+            - Harga jual borong berdasarkan harga pasar rata-rata di Brebes<br>
+            - Biaya tenaga panen sudah termasuk dalam sistem borong<br>
+            - Penyesuaian harga input dapat menggunakan cadangan risiko yang tersedia</p>
+        </div>
+
+    </div> <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <script>
+        // Menunggu tombol dgn id 'btn-download' diklik
+        document.getElementById('btn-download').addEventListener('click', function() {
+            
+            // 1. Ambil elemen yang mau dijadikan PDF
+            //    Inilah gunanya wrapper <div id="proposal-content">
+            const element = document.getElementById('proposal-content');
+            
+            // 2. Tentukan opsi untuk file PDF (nama file, margin, ukuran kertas)
+            const opt = {
+              margin:       [15, 10, 15, 10], // [top, left, bottom, right] dalam mm
+              filename:     'Proposal_BUMDesa_Klikiran.pdf',
+              image:        { type: 'jpeg', quality: 0.98 },
+              html2canvas:  { scale: 2 }, // skala render, makin tinggi makin jelas
+              jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+
+            // 3. Buat dan download PDF-nya
+            //    Ini akan mengambil 'element', lalu 'set' opsi, lalu 'save'
+            html2pdf().from(element).set(opt).save();
+        });
+    </script>
+
+</body>
+</html>
